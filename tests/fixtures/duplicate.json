@@ -1,0 +1,50 @@
+{
+  "status": "success",
+  "meta": {
+    "count": 9
+  },
+  "data": [
+    {
+      "id": 1,
+      "name": "Bitcoin",
+      "slug": "bitcoin",
+      "fa_name": "بیت کوین",
+      "symbol": "BTC",
+      "rank": 1,
+      "usd": 46360.21815288019,
+      "toman": 13457768646.945131,
+      "market_cap": 932764112219.59,
+      "volume": 21211631908.66,
+      "price_change_percent_24h": -3.144510561338,
+      "price_change_percent_irt_24h": -4.300158289370426,
+      "price_change_percent_7d": -2.746478991572,
+      "price_change_percent_irt_7d": -4.959239104476776,
+      "price_change_percent_30d": -28.055997200788,
+      "price_change_percent_irt_30d": -21.687426082176952,
+      "is_stable": false,
+      "last_updated_at": "2026-12-14T22:00:18.000Z",
+      "verified": true
+    },
+    {
+      "id": 36613,
+      "name": "Bitcoin Second Chance",
+      "slug": "bitcoin-second-chance",
+      "fa_name": null,
+      "symbol": "BTC",
+      "rank": 3032,
+      "usd": 0.0017827976102913559,
+      "toman": 517.5229698986468,
+      "market_cap": 37433.83,
+      "volume": 0,
+      "price_change_percent_24h": -3.345041363598,
+      "price_change_percent_irt_24h": -4.49829642429298,
+      "price_change_percent_7d": 179.17663467421,
+      "price_change_percent_irt_7d": 172.82467008458298,
+      "price_change_percent_30d": 45.879928841997,
+      "price_change_percent_irt_30d": 58.79339856095393,
+      "is_stable": false,
+      "last_updated_at": "2026-12-14T22:00:21.000Z",
+      "verified": false
+    }
+  ]
+}

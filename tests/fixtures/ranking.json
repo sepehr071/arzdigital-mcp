@@ -1,0 +1,71 @@
+{
+  "status": "success",
+  "meta": {
+    "count": 7800
+  },
+  "data": [
+    {
+      "id": 1,
+      "name": "Bitcoin",
+      "slug": "bitcoin",
+      "fa_name": "بیت کوین",
+      "symbol": "BTC",
+      "rank": 1,
+      "usd": 46360.21815288019,
+      "toman": 13457768646.945131,
+      "market_cap": 932764112219.59,
+      "volume": 21211631908.66,
+      "price_change_percent_24h": -3.144510561338,
+      "price_change_percent_irt_24h": -4.300158289370426,
+      "price_change_percent_7d": -2.746478991572,
+      "price_change_percent_irt_7d": -4.959239104476776,
+      "price_change_percent_30d": -28.055997200788,
+      "price_change_percent_irt_30d": -21.687426082176952,
+      "is_stable": false,
+      "last_updated_at": "2026-12-14T22:00:18.000Z",
+      "verified": true
+    },
+    {
+      "id": 1013,
+      "name": "Ethereum",
+      "slug": "ethereum",
+      "fa_name": "اتریوم",
+      "symbol": "ETH",
+      "rank": 2,
+      "usd": 1423.2894253731909,
+      "toman": 413162417.4233075,
+      "market_cap": 174071914298.23,
+      "volume": 8147934324.2,
+      "price_change_percent_24h": -3.531696820519,
+      "price_change_percent_irt_24h": -4.682724769916879,
+      "price_change_percent_7d": -1.885523740626,
+      "price_change_percent_irt_7d": -4.117872732355277,
+      "price_change_percent_30d": -19.737069608258,
+      "price_change_percent_irt_30d": -12.632096844725094,
+      "is_stable": false,
+      "last_updated_at": "2026-12-14T22:00:19.000Z",
+      "verified": true
+    },
+    {
+      "id": 812,
+      "name": "Tether USDt",
+      "slug": "tether",
+      "fa_name": "تتر",
+      "symbol": "USDT",
+      "rank": 3,
+      "usd": 0.99918928334028,
+      "toman": 290051.65949299984,
+      "market_cap": 171753959216.77,
+      "volume": 43212801387.17,
+      "price_change_percent_24h": -0.004923316878,
+      "price_change_percent_irt_24h": -1.1980315635351069,
+      "price_change_percent_7d": -0.024537112876,
+      "price_change_percent_irt_7d": -2.2992281909157253,
+      "price_change_percent_30d": -0.033257860823,
+      "price_change_percent_irt_30d": 8.81592041726098,
+      "is_stable": true,
+      "last_updated_at": "2026-12-14T22:00:23.000Z",
+      "verified": true
+    }
+  ]
+}
